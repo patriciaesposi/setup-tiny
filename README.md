@@ -1,0 +1,2 @@
+# setup-tiny
+sandbox
